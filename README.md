@@ -2,7 +2,7 @@
 
 A two-wheel-drive rover built with an **Arduino UNO R4 Minima**, a **TB6612FNG dual motor driver**, and two geared DC motors — my first robotics project (October 2026).
 
-![Bench test of the rover drivetrain](media/photos/bench-test.jpg)
+![Bench test of the rover drivetrain](bench-test.jpg)
 
 ## What it does
 
@@ -21,7 +21,7 @@ The longer-term concept is a rover that follows a marked route between stations,
 | Switched 4×AA battery holder | Motor power (VM); Arduino supplies driver logic voltage (VCC), grounds shared |
 | Breadboard + Dupont jumpers | Temporary connections during the build |
 
-![Parts laid out before assembly](media/photos/parts-layout.jpg)
+![Parts laid out before assembly](parts-layout.jpg)
 
 ## Wiring
 
@@ -54,9 +54,9 @@ The method mattered as much as the fixes: Blink test to verify programming, dire
 
 ## Media
 
-- [Bench test video](media/videos/bench-test.mp4) — drivetrain responding on the bench
-- [Labeled parts layout](media/photos/labeled-parts.jpg)
-- [Full project report (PDF)](docs/Arduino-Rover-Project-Report.pdf) — timeline, wiring record, validation, and design plans
+- [Bench test video](bench-test.mp4) — drivetrain responding on the bench
+- [Labeled parts layout](labeled-parts.jpg)
+- [Full project report (PDF)](Arduino-Rover-Project-Report.pdf) — timeline, wiring record, validation, and design plans
 
 ## Status and next steps
 
